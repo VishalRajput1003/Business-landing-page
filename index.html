@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GrowX Solutions</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background-color: #fff;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      background-color: #1d3557;
+      color: #fff;
+      padding: 20px 0;
+      overflow: hidden;
+    }
+
+    header .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      float: left;
+    }
+
+    nav {
+      float: right;
+    }
+
+    nav ul {
+      list-style: none;
+    }
+
+    nav ul li {
+      display: inline;
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .hero {
+      background: url('https://source.unsplash.com/1600x700/?business') no-repeat center center/cover;
+      color: #fff;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+    }
+
+    .hero .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 30px;
+      background-color: #e63946;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .section {
+      padding: 60px 20px;
+    }
+
+    .section h3 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .card {
+      flex: 1 1 30%;
+      background-color: #f1f1f1;
+      margin: 10px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    form button {
+      padding: 10px 25px;
+      background-color: #1d3557;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      background-color: #1d3557;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">GrowX</h1>
+      <nav>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>We Help Your Business Grow</h2>
+      <p>GrowX provides expert digital solutions to make your brand stand out online.</p>
+      <a href="#contact" class="btn">Start Now</a>
+    </div>
+  </section>
+
+  <section id="services" class="section services">
+    <div class="container">
+      <h3>Our Services</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>Web Design</h4>
+          <p>Custom websites that are beautiful, fast, and responsive.</p>
+        </div>
+        <div class="card">
+          <h4>SEO Optimization</h4>
+          <p>Rank higher on search engines and reach more people.</p>
+        </div>
+        <div class="card">
+          <h4>Hosting Setup</h4>
+          <p>Reliable hosting and fast website deployment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <h3>About GrowX</h3>
+      <p>We are a team of passionate developers, designers, and marketers helping startups and small businesses build strong online presence.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h3>Contact Us</h3>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 GrowX Solutions. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thanks for contacting us! We will get back to you soon.');
+    });
+  </script>
+
+</body>
+</html>
